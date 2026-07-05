@@ -87,9 +87,6 @@ Provides strategic business insights and actionable recommendations.
 
 ---
 
-## Project Screenshots
-(Add screenshots here)
-
 ---
 
 ## Business Impact
